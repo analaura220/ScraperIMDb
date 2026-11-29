@@ -84,7 +84,7 @@ def stage_analyze(config: PipelineConfig) -> dict:
     report = database.load_quality_report(config.processed_dir)
     return analysis.run_analysis(films, films_countries, config.years, config.max_films_per_year,
                                  config.top_n_countries, config.rankings_dir,
-                                 report.get("removidos_sem_pais_por_ano", {}))
+                                 report.get("removidos_sem_pais_por_ano", {}), config.min_rating)
 
 
 def stage_plot(config: PipelineConfig, results: dict | None) -> None:
@@ -93,7 +93,8 @@ def stage_plot(config: PipelineConfig, results: dict | None) -> None:
         results = stage_analyze(config)
     data_file = config.processed_dir / "filmes.csv"
     visualizations.generate_all(films, results, config.years, config.graphs_dir,
-                                data_file, database.file_sha256(data_file))
+                                data_file, database.file_sha256(data_file),
+                                config.min_rating, config.min_votes)
 
 
 # --------------------------------------------------------------------------

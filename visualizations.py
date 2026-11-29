@@ -32,6 +32,10 @@ TEXT_MUTED = "#666666"
 GRID = "#e5e5e5"
 DPI = 150
 
+# Critério exibido nos textos dos gráficos (definido em generate_all a partir da configuração).
+_RATING = "7.0"
+_VOTES = "1.000"
+
 
 def _style() -> None:
     sns.set_theme(style="whitegrid", rc={
@@ -81,8 +85,8 @@ def plot_annual_rankings(top: pd.DataFrame, summary: pd.DataFrame, path: Path) -
     for ax in axes.flat[len(years):]:
         ax.axis("off")
     for ax in axes[-1]:
-        ax.set_xlabel("Quantidade de filmes com nota ≥ 8.0")
-    fig.suptitle("Os 5 países com mais filmes bem avaliados (nota IMDb ≥ 8.0), por ano",
+        ax.set_xlabel(f"Quantidade de filmes com nota ≥ {_RATING}")
+    fig.suptitle(f"Os 5 países com mais filmes bem avaliados (nota IMDb ≥ {_RATING}), por ano",
                  fontsize=15, fontweight="bold", y=1.0)
     fig.tight_layout()
     _source_note(fig, SOURCE + " Coproduções contam para todos os países envolvidos.")
@@ -120,7 +124,7 @@ def plot_country_evolution(counts: pd.DataFrame, top: pd.DataFrame, years: list[
     ax.set_xlim(years[0] - 0.3, years[-1] + 1.6)
     ax.set_ylim(bottom=0)
     ax.set_xlabel("Ano de lançamento")
-    ax.set_ylabel("Quantidade de filmes com nota ≥ 8.0")
+    ax.set_ylabel(f"Quantidade de filmes com nota ≥ {_RATING}")
     ax.set_title(f"Evolução dos {len(countries)} países mais presentes nos rankings anuais (2016–2025)"
                  if years[0] == 2016 and years[-1] == 2025 else
                  f"Evolução dos {len(countries)} países mais presentes nos rankings anuais")
@@ -141,7 +145,7 @@ def plot_country_totals(totals: pd.DataFrame, path: Path, limit: int = 15) -> Pa
         ax.text(v + xmax * 0.01, y, f"{v}  · {t}× no top 5", va="center", fontsize=9, color=TEXT)
     ax.set_xlim(0, xmax * 1.25)
     ax.grid(axis="y", visible=False)
-    ax.set_xlabel("Quantidade total de filmes com nota ≥ 8.0 no período")
+    ax.set_xlabel(f"Quantidade total de filmes com nota ≥ {_RATING} no período")
     ax.set_ylabel("País de origem")
     ax.set_title(f"Comparação geral: os {len(data)} países com mais filmes bem avaliados (todos os anos)")
     _source_note(fig, SOURCE + " Um filme coproduzido conta para cada país.")
@@ -151,7 +155,7 @@ def plot_country_totals(totals: pd.DataFrame, path: Path, limit: int = 15) -> Pa
 def plot_rating_distribution(films: pd.DataFrame, path: Path) -> Path:
     """4) Distribuição das notas: histograma geral + distribuição por ano."""
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15, 5.8), gridspec_kw={"width_ratios": [1.1, 1]})
-    bins = np.round(np.arange(7.95, films["nota"].max() + 0.15, 0.1), 2)
+    bins = np.round(np.arange(films["nota"].min() - 0.05, films["nota"].max() + 0.15, 0.1), 2)
     ax1.hist(films["nota"], bins=bins, color=PRIMARY, edgecolor="white", linewidth=1.5)
     mean, median = films["nota"].mean(), films["nota"].median()
     ax1.axvline(mean, color=TEXT, linestyle="--", linewidth=1.5)
@@ -183,16 +187,17 @@ def plot_collection_coverage(summary: pd.DataFrame, path: Path) -> Path:
            edgecolor="white", linewidth=0, label="Eliminados (sem país na fonte)")
     limit = int(summary["limite"].iloc[0])
     ax.axhline(limit, color=TEXT, linestyle="--", linewidth=1.2)
-    ax.text(summary["ano"].max() + 0.3, limit + limit * 0.02, f"limite = {limit} filmes/ano",
+    # Rótulo do limite bem acima da linha, para não encostar nos valores das barras.
+    ax.text(summary["ano"].max() + 0.3, limit * 1.09, f"limite = {limit} filmes/ano",
             ha="right", va="bottom", fontsize=9, color=TEXT)
     for x, k, r in zip(summary["ano"], kept, removed):
         ax.text(x, k / 2, str(k), ha="center", va="center", fontsize=9, color="white", fontweight="bold")
         if r:
             ax.text(x, k + r + limit * 0.015, f"−{r}", ha="center", fontsize=9, color=TEXT_MUTED)
     ax.set_xticks(summary["ano"])
-    ax.set_ylim(0, limit * 1.15)
+    ax.set_ylim(0, limit * 1.22)
     ax.set_xlabel("Ano de lançamento")
-    ax.set_ylabel("Quantidade de filmes (nota ≥ 8.0, ≥ 1.000 votos)")
+    ax.set_ylabel(f"Quantidade de filmes (nota ≥ {_RATING}, ≥ {_VOTES} votos)")
     ax.set_title(f"Filmes encontrados por ano: {int(kept.sum())} analisados e "
                  f"{int(removed.sum())} eliminados por falta de país")
     ax.legend(loc="upper left", frameon=False)
@@ -202,7 +207,11 @@ def plot_collection_coverage(summary: pd.DataFrame, path: Path) -> Path:
 
 
 def generate_all(films: pd.DataFrame, results: dict[str, pd.DataFrame], years: list[int],
-                 out_dir: Path, data_file: Path, data_sha256: str) -> list[Path]:
+                 out_dir: Path, data_file: Path, data_sha256: str,
+                 min_rating: float = 7.0, min_votes: int = 1000) -> list[Path]:
+    global _RATING, _VOTES
+    _RATING = f"{min_rating:.1f}"
+    _VOTES = f"{min_votes:,}".replace(",", ".")
     _style()
     out_dir.mkdir(parents=True, exist_ok=True)
     paths = [

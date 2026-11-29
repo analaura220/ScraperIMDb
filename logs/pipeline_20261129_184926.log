@@ -1,0 +1,27 @@
+18:49:26 | INFO    | pipeline       | Log da execução: /home/ana22/Documents/Faculdade/8periodo/Mineracao de Dados/TrabalhoFinal/logs/pipeline_20261129_184926.log
+18:49:26 | INFO    | pipeline       | Parâmetros: {'start_year': 2016, 'end_year': 2025, 'max_films_per_year': 100, 'min_rating': 7.0, 'min_votes': 1000, 'title_types': ('movie',), 'top_n_countries': 5, 'min_seconds_between_requests': 1.0, 'max_retries': 4, 'timeout_seconds': 120, 'sparql_batch_size': 50, 'refresh_downloads': False}
+18:49:26 | INFO    | pipeline       | === Etapa: analise ===
+18:49:26 | INFO    | analysis       | Top 5 de 2016: United States (61); United Kingdom (16); India (13); France (12); Germany (6)
+18:49:26 | INFO    | analysis       | Top 5 de 2017: United States (62); United Kingdom (17); India (14); France (11); Germany (5)
+18:49:26 | INFO    | analysis       | Top 5 de 2018: United States (52); India (23); United Kingdom (10); France (6); Japan (5)
+18:49:26 | INFO    | analysis       | Top 5 de 2019: United States (57); India (17); United Kingdom (14); France (10); Spain (3)
+18:49:26 | INFO    | analysis       | Top 5 de 2020: United States (43); India (18); United Kingdom (13); Japan (7); Sweden (4)
+18:49:26 | INFO    | analysis       | Top 5 de 2021: United States (52); India (21); United Kingdom (12); France (8); Japan (6)
+18:49:26 | INFO    | analysis       | Top 5 de 2022: United States (48); India (31); United Kingdom (13); France (8); Germany (6)
+18:49:26 | INFO    | analysis       | Top 5 de 2023: United States (47); India (23); United Kingdom (15); France (8); Japan (7)
+18:49:26 | INFO    | analysis       | Top 5 de 2024: United States (41); India (31); United Kingdom (13); France (8); Japan (4)
+18:49:26 | INFO    | analysis       | Top 5 de 2025: United States (38); India (26); United Kingdom (13); France (11); Germany (7)
+18:49:26 | INFO    | analysis       | Filmes eliminados por falta de país: 12
+18:49:26 | WARNING | analysis       | Ano 2020 não atingiu o limite: 98 de 100 filmes analisados
+18:49:26 | WARNING | analysis       | Ano 2023 não atingiu o limite: 98 de 100 filmes analisados
+18:49:26 | WARNING | analysis       | Ano 2024 não atingiu o limite: 97 de 100 filmes analisados
+18:49:26 | WARNING | analysis       | Ano 2025 não atingiu o limite: 95 de 100 filmes analisados
+18:49:26 | INFO    | pipeline       | Etapa analise concluída em 0.1 s
+18:49:26 | INFO    | pipeline       | === Etapa: graficos ===
+18:49:28 | INFO    | visualizations | Gráfico salvo: 1_ranking_anual_paises.png
+18:49:29 | INFO    | visualizations | Gráfico salvo: 2_evolucao_paises.png
+18:49:29 | INFO    | visualizations | Gráfico salvo: 3_total_por_pais.png
+18:49:30 | INFO    | visualizations | Gráfico salvo: 4_distribuicao_notas.png
+18:49:30 | INFO    | visualizations | Gráfico salvo: 5_cobertura_coleta.png
+18:49:30 | INFO    | pipeline       | Etapa graficos concluída em 3.8 s
+18:49:30 | INFO    | pipeline       | Pipeline finalizado em 3.9 s

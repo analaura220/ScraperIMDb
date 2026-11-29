@@ -1,6 +1,6 @@
 # Ranking dos países por ano
 
-Critério: quantidade de filmes com nota IMDb >= 8.0 em que o país aparece como país de origem (coproduções contam para todos os países envolvidos). Filmes sem país de produção na fonte foram eliminados da análise.
+Critério: quantidade de filmes com nota IMDb >= 7.0 em que o país aparece como país de origem (coproduções contam para todos os países envolvidos). Filmes sem país de produção na fonte foram eliminados da análise.
 
 Total eliminado por falta de país: 12 filmes.
 

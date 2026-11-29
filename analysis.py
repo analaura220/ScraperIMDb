@@ -93,10 +93,10 @@ def rating_statistics(films: pd.DataFrame) -> pd.DataFrame:
     return stats.rename_axis("estatistica").reset_index(name="nota")
 
 
-def ranking_markdown(top: pd.DataFrame, summary: pd.DataFrame) -> str:
+def ranking_markdown(top: pd.DataFrame, summary: pd.DataFrame, min_rating: float = 7.0) -> str:
     """Tabelas em Markdown no formato pedido no enunciado (uma por ano)."""
     lines = ["# Ranking dos países por ano", "",
-             "Critério: quantidade de filmes com nota IMDb >= 8.0 em que o país aparece "
+             f"Critério: quantidade de filmes com nota IMDb >= {min_rating:.1f} em que o país aparece "
              "como país de origem (coproduções contam para todos os países envolvidos). "
              "Filmes sem país de produção na fonte foram eliminados da análise.", "",
              f"Total eliminado por falta de país: {int(summary['eliminados_sem_pais'].sum())} filmes.", ""]
@@ -117,7 +117,8 @@ def ranking_markdown(top: pd.DataFrame, summary: pd.DataFrame) -> str:
 
 def run_analysis(films: pd.DataFrame, films_countries: pd.DataFrame, years: list[int],
                  max_per_year: int, top_n: int, out_dir: Path,
-                 removed_no_country: dict | None = None) -> dict[str, pd.DataFrame]:
+                 removed_no_country: dict | None = None,
+                 min_rating: float = 7.0) -> dict[str, pd.DataFrame]:
     out_dir.mkdir(parents=True, exist_ok=True)
     counts = country_counts_by_year(films_countries)
     top = top_countries_by_year(counts, top_n)
@@ -130,7 +131,7 @@ def run_analysis(films: pd.DataFrame, films_countries: pd.DataFrame, years: list
     totals.to_csv(out_dir / "total_por_pais.csv", index=False)
     summary.to_csv(out_dir / "resumo_coleta_por_ano.csv", index=False)
     stats.to_csv(out_dir / "estatisticas_notas.csv", index=False)
-    (out_dir / "rankings.md").write_text(ranking_markdown(top, summary), encoding="utf-8")
+    (out_dir / "rankings.md").write_text(ranking_markdown(top, summary, min_rating), encoding="utf-8")
 
     for year, group in top.groupby("ano"):
         logger.info("Top %d de %d: %s", top_n, year,

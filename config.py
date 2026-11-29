@@ -41,7 +41,7 @@ class PipelineConfig:
     start_year: int = 2016
     end_year: int = 2025
     max_films_per_year: int = 100
-    min_rating: float = 8.0
+    min_rating: float = 7.0
     # Piso de votos para evitar notas infladas por pouquíssimos avaliadores
     # (ver README, seção "Decisões técnicas").
     min_votes: int = 1000
