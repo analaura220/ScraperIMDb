@@ -1,0 +1,26 @@
+[
+  {
+    "arquivo": "title.basics.tsv.gz",
+    "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+    "bytes": 231228837,
+    "modificado_em": "2026-11-29T20:30:15.153566+00:00"
+  },
+  {
+    "arquivo": "title.ratings.tsv.gz",
+    "url": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "bytes": 8782317,
+    "modificado_em": "2026-11-29T20:30:15.556564+00:00"
+  },
+  {
+    "arquivo": "title.crew.tsv.gz",
+    "url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+    "bytes": 84355120,
+    "modificado_em": "2026-11-29T20:30:18.864543+00:00"
+  },
+  {
+    "arquivo": "name.basics.tsv.gz",
+    "url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+    "bytes": 313696427,
+    "modificado_em": "2026-11-29T20:30:33.792449+00:00"
+  }
+]

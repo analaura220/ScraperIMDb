@@ -1,0 +1,12 @@
+# Arquivos oficiais do IMDb (200–300 MB cada; o pipeline baixa de novo com `python main.py`)
+data/raw/imdb/*.tsv.gz
+data/raw/imdb/*.part
+
+# Ambiente e cache do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Arquivos temporários de editor
+.gitignore.save*

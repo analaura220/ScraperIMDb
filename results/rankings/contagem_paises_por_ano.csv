@@ -1,0 +1,282 @@
+ano,pais,qtd_filmes,nota_media
+2016,United States,61,7.44
+2016,United Kingdom,16,7.33
+2016,India,13,7.66
+2016,France,12,7.42
+2016,Germany,6,7.12
+2016,Australia,5,7.54
+2016,Japan,4,7.82
+2016,Belgium,4,7.35
+2016,South Korea,3,7.7
+2016,Spain,3,7.5
+2016,New Zealand,2,7.6
+2016,Ireland,2,7.55
+2016,Italy,2,7.45
+2016,Canada,2,7.35
+2016,Sweden,2,7.0
+2016,Bangladesh,1,8.8
+2016,Turkey,1,8.1
+2016,Iran,1,7.7
+2016,Brazil,1,7.4
+2016,Austria,1,7.3
+2016,Czech Republic,1,7.2
+2016,Mexico,1,7.2
+2016,Taiwan,1,7.2
+2016,China,1,7.1
+2016,Denmark,1,7.0
+2016,Netherlands,1,7.0
+2016,Norway,1,7.0
+2017,United States,62,7.43
+2017,United Kingdom,17,7.46
+2017,India,14,7.62
+2017,France,11,7.48
+2017,Germany,5,7.24
+2017,South Korea,4,7.45
+2017,Canada,3,7.6
+2017,Ireland,3,7.27
+2017,Turkey,2,7.9
+2017,Mexico,2,7.85
+2017,Hungary,2,7.75
+2017,Japan,2,7.7
+2017,Denmark,2,7.2
+2017,Spain,2,7.15
+2017,Sweden,2,7.15
+2017,Czech Republic,2,7.1
+2017,Austria,1,8.1
+2017,Brazil,1,7.8
+2017,Italy,1,7.8
+2017,Netherlands,1,7.8
+2017,Poland,1,7.8
+2017,Luxembourg,1,7.7
+2017,Belgium,1,7.6
+2017,Lebanon,1,7.6
+2017,Russia,1,7.6
+2017,Thailand,1,7.6
+2017,Australia,1,7.3
+2017,Norway,1,7.3
+2017,Cambodia,1,7.2
+2017,Chile,1,7.1
+2017,China,1,7.0
+2018,United States,52,7.41
+2018,India,23,7.83
+2018,United Kingdom,10,7.45
+2018,France,6,7.53
+2018,Japan,5,7.64
+2018,Turkey,4,7.62
+2018,Germany,4,7.6
+2018,Australia,3,7.47
+2018,Denmark,3,7.3
+2018,Italy,3,7.27
+2018,Sweden,2,7.6
+2018,China,2,7.35
+2018,Mexico,2,7.35
+2018,South Korea,2,7.3
+2018,Lebanon,1,8.4
+2018,New Zealand,1,8.2
+2018,Norway,1,7.7
+2018,Ireland,1,7.5
+2018,Poland,1,7.5
+2018,Switzerland,1,7.5
+2018,Spain,1,7.4
+2019,United States,57,7.45
+2019,India,17,7.99
+2019,United Kingdom,14,7.55
+2019,France,10,7.59
+2019,Spain,3,7.57
+2019,China,3,7.1
+2019,South Korea,2,7.75
+2019,Italy,2,7.4
+2019,Canada,2,7.3
+2019,Australia,2,7.25
+2019,Sweden,2,7.25
+2019,Brazil,2,7.2
+2019,Turkey,1,8.2
+2019,North Macedonia,1,8.0
+2019,Czech Republic,1,7.9
+2019,New Zealand,1,7.9
+2019,Iran,1,7.7
+2019,Poland,1,7.7
+2019,Argentina,1,7.6
+2019,Japan,1,7.5
+2019,Germany,1,7.4
+2019,Hungary,1,7.3
+2019,Ireland,1,7.2
+2019,Iraq,1,7.1
+2019,Hong Kong,1,7.0
+2020,United States,43,7.44
+2020,India,18,7.63
+2020,United Kingdom,13,7.56
+2020,Japan,7,7.94
+2020,Sweden,4,7.72
+2020,Germany,4,7.6
+2020,France,3,8.07
+2020,Denmark,3,7.8
+2020,Netherlands,3,7.6
+2020,Russia,3,7.3
+2020,Italy,3,7.17
+2020,Norway,2,8.1
+2020,Romania,2,7.7
+2020,Poland,2,7.55
+2020,Ireland,2,7.5
+2020,Iran,2,7.45
+2020,Canada,2,7.05
+2020,South Korea,2,7.05
+2020,South Africa,1,8.1
+2020,Austria,1,8.0
+2020,Bosnia and Herzegovina,1,8.0
+2020,Luxembourg,1,8.0
+2020,Serbia,1,8.0
+2020,Turkey,1,8.0
+2020,Saudi Arabia,1,7.9
+2020,Chile,1,7.5
+2020,Czech Republic,1,7.5
+2020,Finland,1,7.5
+2020,Belarus,1,7.4
+2020,Taiwan,1,7.3
+2020,Argentina,1,7.1
+2020,Australia,1,7.1
+2020,Belgium,1,7.1
+2021,United States,52,7.39
+2021,India,21,7.82
+2021,United Kingdom,12,7.29
+2021,France,8,7.5
+2021,Japan,6,7.68
+2021,Germany,5,7.18
+2021,Norway,4,7.65
+2021,Denmark,4,7.48
+2021,Spain,4,7.28
+2021,Canada,3,7.67
+2021,Sweden,3,7.53
+2021,Estonia,3,7.4
+2021,Finland,3,7.37
+2021,Jordan,2,8.0
+2021,Italy,2,7.6
+2021,Netherlands,2,7.45
+2021,Serbia,1,8.6
+2021,Hungary,1,8.0
+2021,United Arab Emirates,1,8.0
+2021,Slovenia,1,7.9
+2021,Hong Kong,1,7.6
+2021,Iran,1,7.5
+2021,China,1,7.2
+2021,Colombia,1,7.2
+2021,Dominican Republic,1,7.2
+2021,Puerto Rico,1,7.2
+2021,Russia,1,7.2
+2021,South Korea,1,7.2
+2021,Australia,1,7.1
+2021,Argentina,1,7.0
+2021,Belgium,1,7.0
+2021,Bulgaria,1,7.0
+2021,Mexico,1,7.0
+2022,United States,48,7.38
+2022,India,31,7.76
+2022,United Kingdom,13,7.28
+2022,France,8,7.44
+2022,Germany,6,7.45
+2022,South Korea,5,7.32
+2022,Sweden,4,7.28
+2022,Belgium,3,7.53
+2022,Japan,3,7.33
+2022,Canada,3,7.23
+2022,Ireland,2,7.65
+2022,Netherlands,2,7.6
+2022,Greece,2,7.3
+2022,Spain,2,7.3
+2022,Turkey,2,7.3
+2022,Denmark,2,7.25
+2022,Australia,2,7.15
+2022,Iran,1,7.9
+2022,Italy,1,7.7
+2022,Argentina,1,7.6
+2022,Mexico,1,7.5
+2022,Croatia,1,7.4
+2022,Hungary,1,7.1
+2022,Norway,1,7.1
+2023,United States,47,7.41
+2023,India,23,7.65
+2023,United Kingdom,15,7.39
+2023,France,8,7.46
+2023,Japan,7,7.49
+2023,Germany,4,7.68
+2023,Canada,4,7.15
+2023,Italy,3,7.5
+2023,Ireland,3,7.47
+2023,Spain,2,7.7
+2023,Sweden,2,7.7
+2023,Poland,2,7.4
+2023,Belgium,2,7.35
+2023,Ukraine,1,8.5
+2023,Uruguay,1,7.8
+2023,Denmark,1,7.7
+2023,Turkey,1,7.7
+2023,Finland,1,7.2
+2023,Switzerland,1,7.2
+2023,Australia,1,7.0
+2023,United Arab Emirates,1,7.0
+2024,United States,41,7.33
+2024,India,31,7.62
+2024,United Kingdom,13,7.25
+2024,France,8,7.45
+2024,Japan,4,7.95
+2024,Germany,4,7.25
+2024,Norway,3,7.93
+2024,Australia,3,7.57
+2024,Belgium,3,7.53
+2024,Canada,3,7.5
+2024,Jordan,2,8.2
+2024,Italy,2,7.9
+2024,Israel,2,7.8
+2024,Iran,2,7.45
+2024,Ireland,2,7.35
+2024,Denmark,2,7.3
+2024,Spain,2,7.1
+2024,Hungary,1,8.4
+2024,New Zealand,1,8.4
+2024,The Gambia,1,8.4
+2024,United Arab Emirates,1,8.4
+2024,Brazil,1,8.1
+2024,Palestine,1,8.0
+2024,Turkey,1,8.0
+2024,Thailand,1,7.9
+2024,Latvia,1,7.8
+2024,Netherlands,1,7.8
+2024,Switzerland,1,7.5
+2024,Sweden,1,7.4
+2024,Bangladesh,1,7.2
+2024,Poland,1,7.0
+2025,United States,38,7.38
+2025,India,26,7.61
+2025,United Kingdom,13,7.51
+2025,France,11,7.35
+2025,Germany,7,7.39
+2025,Japan,6,7.7
+2025,Denmark,5,7.3
+2025,Sweden,4,7.4
+2025,Canada,4,7.38
+2025,South Korea,3,7.3
+2025,China,2,7.45
+2025,Norway,2,7.35
+2025,Brazil,2,7.15
+2025,Hong Kong,2,7.1
+2025,Spain,2,7.05
+2025,Tunisia,1,8.2
+2025,Colombia,1,7.8
+2025,Iceland,1,7.7
+2025,Switzerland,1,7.7
+2025,Iran,1,7.4
+2025,Ireland,1,7.4
+2025,Jordan,1,7.4
+2025,Mexico,1,7.4
+2025,Palestine,1,7.4
+2025,Qatar,1,7.4
+2025,Saudi Arabia,1,7.4
+2025,Turkey,1,7.4
+2025,Czech Republic,1,7.3
+2025,Italy,1,7.3
+2025,Taiwan,1,7.3
+2025,Netherlands,1,7.2
+2025,Australia,1,7.1
+2025,Belgium,1,7.1
+2025,Morocco,1,7.1
+2025,Poland,1,7.0

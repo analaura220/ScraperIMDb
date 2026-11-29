@@ -1,0 +1,68 @@
+pais,qtd_filmes,nota_media,anos_com_filmes,vezes_no_top
+United States,501,7.41,10,10
+India,217,7.72,10,10
+United Kingdom,136,7.41,10,10
+France,85,7.49,10,9
+Germany,46,7.37,10,4
+Japan,45,7.7,10,5
+Canada,26,7.37,9,0
+Sweden,26,7.42,10,1
+Denmark,23,7.39,9,0
+South Korea,22,7.4,8,0
+Spain,21,7.35,9,1
+Australia,20,7.36,10,0
+Italy,20,7.47,10,0
+Ireland,17,7.44,9,0
+Belgium,16,7.38,8,0
+Norway,15,7.63,8,0
+Turkey,14,7.74,9,0
+Netherlands,11,7.52,7,0
+China,10,7.22,6,0
+Iran,9,7.56,7,0
+Poland,9,7.43,7,0
+Mexico,8,7.44,6,0
+Brazil,7,7.43,5,0
+Czech Republic,6,7.35,5,0
+Hungary,6,7.72,5,0
+Finland,5,7.36,3,0
+Jordan,5,7.96,3,0
+New Zealand,5,7.94,4,0
+Russia,5,7.34,3,0
+Argentina,4,7.32,4,0
+Hong Kong,4,7.2,3,0
+Switzerland,4,7.48,4,0
+Austria,3,7.8,3,0
+Estonia,3,7.4,1,0
+Taiwan,3,7.27,3,0
+United Arab Emirates,3,7.8,3,0
+Bangladesh,2,8.0,2,0
+Chile,2,7.3,2,0
+Colombia,2,7.5,2,0
+Greece,2,7.3,1,0
+Israel,2,7.8,1,0
+Lebanon,2,8.0,2,0
+Luxembourg,2,7.85,2,0
+Palestine,2,7.7,2,0
+Romania,2,7.7,1,0
+Saudi Arabia,2,7.65,2,0
+Serbia,2,8.3,2,0
+Thailand,2,7.75,2,0
+Belarus,1,7.4,1,0
+Bosnia and Herzegovina,1,8.0,1,0
+Bulgaria,1,7.0,1,0
+Cambodia,1,7.2,1,0
+Croatia,1,7.4,1,0
+Dominican Republic,1,7.2,1,0
+Iceland,1,7.7,1,0
+Iraq,1,7.1,1,0
+Latvia,1,7.8,1,0
+Morocco,1,7.1,1,0
+North Macedonia,1,8.0,1,0
+Puerto Rico,1,7.2,1,0
+Qatar,1,7.4,1,0
+Slovenia,1,7.9,1,0
+South Africa,1,8.1,1,0
+The Gambia,1,8.4,1,0
+Tunisia,1,8.2,1,0
+Ukraine,1,8.5,1,0
+Uruguay,1,7.8,1,0

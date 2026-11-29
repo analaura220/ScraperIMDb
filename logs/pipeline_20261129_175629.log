@@ -1,0 +1,76 @@
+17:56:29 | INFO    | pipeline       | Log da execução: /home/ana22/Documents/Faculdade/8periodo/Mineracao de Dados/TrabalhoFinal/logs/pipeline_20261129_175629.log
+17:56:29 | INFO    | pipeline       | Parâmetros: {'start_year': 2016, 'end_year': 2025, 'max_films_per_year': 100, 'min_rating': 7.0, 'min_votes': 1000, 'title_types': ('movie',), 'top_n_countries': 5, 'min_seconds_between_requests': 1.0, 'max_retries': 4, 'timeout_seconds': 120, 'sparql_batch_size': 50, 'refresh_downloads': False}
+17:56:29 | INFO    | pipeline       | === Etapa: coleta ===
+17:56:29 | INFO    | crawler        | Acessando a página-índice dos dados do IMDb: https://datasets.imdbws.com/
+17:56:29 | INFO    | crawler        | robots.txt de https://datasets.imdbws.com lido (HTTP 404)
+17:56:29 | INFO    | crawler        | 7 arquivos encontrados na página: name.basics.tsv.gz, title.akas.tsv.gz, title.basics.tsv.gz, title.crew.tsv.gz, title.episode.tsv.gz, title.principals.tsv.gz, title.ratings.tsv.gz
+17:56:29 | INFO    | crawler        | Usando cópia local de title.basics.tsv.gz (use --atualizar para baixar de novo)
+17:56:29 | INFO    | crawler        | Usando cópia local de title.ratings.tsv.gz (use --atualizar para baixar de novo)
+17:56:29 | INFO    | crawler        | Usando cópia local de title.crew.tsv.gz (use --atualizar para baixar de novo)
+17:56:29 | INFO    | crawler        | Usando cópia local de name.basics.tsv.gz (use --atualizar para baixar de novo)
+17:56:46 | INFO    | scraper        | title.basics: 13012844 títulos lidos, 198526 longas-metragens entre 2016 e 2025
+17:56:47 | INFO    | scraper        | 108931 desses filmes possuem avaliação no IMDb
+17:56:47 | INFO    | scraper        | Ano 2016: 376 filmes elegíveis (nota >= 7.0 e >= 1000 votos), 100 selecionados
+17:56:47 | INFO    | scraper        | Ano 2017: 377 filmes elegíveis (nota >= 7.0 e >= 1000 votos), 100 selecionados
+17:56:47 | INFO    | scraper        | Ano 2018: 419 filmes elegíveis (nota >= 7.0 e >= 1000 votos), 100 selecionados
+17:56:47 | INFO    | scraper        | Ano 2019: 406 filmes elegíveis (nota >= 7.0 e >= 1000 votos), 100 selecionados
+17:56:47 | INFO    | scraper        | Ano 2020: 260 filmes elegíveis (nota >= 7.0 e >= 1000 votos), 100 selecionados
+17:56:47 | INFO    | scraper        | Ano 2021: 351 filmes elegíveis (nota >= 7.0 e >= 1000 votos), 100 selecionados
+17:56:47 | INFO    | scraper        | Ano 2022: 420 filmes elegíveis (nota >= 7.0 e >= 1000 votos), 100 selecionados
+17:56:47 | INFO    | scraper        | Ano 2023: 410 filmes elegíveis (nota >= 7.0 e >= 1000 votos), 100 selecionados
+17:56:47 | INFO    | scraper        | Ano 2024: 437 filmes elegíveis (nota >= 7.0 e >= 1000 votos), 100 selecionados
+17:56:47 | INFO    | scraper        | Ano 2025: 363 filmes elegíveis (nota >= 7.0 e >= 1000 votos), 100 selecionados
+17:57:12 | INFO    | pipeline       | Diretores: 1000 filmes com diretor, 912 nomes resolvidos de 912
+17:57:13 | INFO    | crawler        | robots.txt de https://qlever.dev lido (HTTP 404)
+17:57:15 | INFO    | crawler        | Wikidata lote 1/20: 50 filmes consultados, 49 encontrados
+17:57:17 | INFO    | crawler        | Wikidata lote 2/20: 50 filmes consultados, 50 encontrados
+17:57:19 | INFO    | crawler        | Wikidata lote 3/20: 50 filmes consultados, 49 encontrados
+17:57:19 | INFO    | crawler        | Wikidata lote 4/20: 50 filmes consultados, 50 encontrados
+17:57:20 | INFO    | crawler        | Wikidata lote 5/20: 50 filmes consultados, 50 encontrados
+17:57:21 | INFO    | crawler        | Wikidata lote 6/20: 50 filmes consultados, 49 encontrados
+17:57:22 | INFO    | crawler        | Wikidata lote 7/20: 50 filmes consultados, 50 encontrados
+17:57:23 | INFO    | crawler        | Wikidata lote 8/20: 50 filmes consultados, 50 encontrados
+17:57:24 | INFO    | crawler        | Wikidata lote 9/20: 50 filmes consultados, 48 encontrados
+17:57:25 | INFO    | crawler        | Wikidata lote 10/20: 50 filmes consultados, 50 encontrados
+17:57:26 | INFO    | crawler        | Wikidata lote 11/20: 50 filmes consultados, 46 encontrados
+17:57:27 | INFO    | crawler        | Wikidata lote 12/20: 50 filmes consultados, 49 encontrados
+17:57:28 | INFO    | crawler        | Wikidata lote 13/20: 50 filmes consultados, 50 encontrados
+17:57:29 | INFO    | crawler        | Wikidata lote 14/20: 50 filmes consultados, 50 encontrados
+17:57:30 | INFO    | crawler        | Wikidata lote 15/20: 50 filmes consultados, 50 encontrados
+17:57:31 | INFO    | crawler        | Wikidata lote 16/20: 50 filmes consultados, 50 encontrados
+17:57:32 | INFO    | crawler        | Wikidata lote 17/20: 50 filmes consultados, 50 encontrados
+17:57:33 | INFO    | crawler        | Wikidata lote 18/20: 50 filmes consultados, 50 encontrados
+17:57:34 | INFO    | crawler        | Wikidata lote 19/20: 50 filmes consultados, 50 encontrados
+17:57:35 | INFO    | crawler        | Wikidata lote 20/20: 50 filmes consultados, 50 encontrados
+17:57:35 | INFO    | database       | Dados brutos salvos: filmes_brutos.csv, filmes_brutos.json (1000 registros)
+17:57:35 | INFO    | pipeline       | Etapa coleta concluída em 66.3 s
+17:57:35 | INFO    | pipeline       | === Etapa: limpeza ===
+17:57:35 | WARNING | data_cleaning  | 12 filmes eliminados por não terem país de produção na fonte: {2020: 2, 2023: 2, 2024: 3, 2025: 5}
+17:57:35 | INFO    | data_cleaning  | Limpeza concluída: 1000 brutos -> 988 tratados
+17:57:35 | INFO    | database       | Dados tratados salvos em /home/ana22/Documents/Faculdade/8periodo/Mineracao de Dados/TrabalhoFinal/data/processed (988 filmes, 1403 vínculos filme-país)
+17:57:35 | INFO    | pipeline       | Etapa limpeza concluída em 0.2 s
+17:57:35 | INFO    | pipeline       | === Etapa: analise ===
+17:57:35 | INFO    | analysis       | Top 5 de 2016: United States (61); United Kingdom (16); India (13); France (12); Germany (6)
+17:57:35 | INFO    | analysis       | Top 5 de 2017: United States (62); United Kingdom (17); India (14); France (11); Germany (5)
+17:57:35 | INFO    | analysis       | Top 5 de 2018: United States (52); India (23); United Kingdom (10); France (6); Japan (5)
+17:57:35 | INFO    | analysis       | Top 5 de 2019: United States (57); India (17); United Kingdom (14); France (10); Spain (3)
+17:57:35 | INFO    | analysis       | Top 5 de 2020: United States (43); India (18); United Kingdom (13); Japan (7); Sweden (4)
+17:57:35 | INFO    | analysis       | Top 5 de 2021: United States (52); India (21); United Kingdom (12); France (8); Japan (6)
+17:57:35 | INFO    | analysis       | Top 5 de 2022: United States (48); India (31); United Kingdom (13); France (8); Germany (6)
+17:57:35 | INFO    | analysis       | Top 5 de 2023: United States (47); India (23); United Kingdom (15); France (8); Japan (7)
+17:57:35 | INFO    | analysis       | Top 5 de 2024: United States (41); India (31); United Kingdom (13); France (8); Japan (4)
+17:57:35 | INFO    | analysis       | Top 5 de 2025: United States (38); India (26); United Kingdom (13); France (11); Germany (7)
+17:57:35 | INFO    | analysis       | Filmes eliminados por falta de país: 12
+17:57:35 | WARNING | analysis       | Ano 2020 não atingiu o limite: 98 de 100 filmes analisados
+17:57:35 | WARNING | analysis       | Ano 2023 não atingiu o limite: 98 de 100 filmes analisados
+17:57:35 | WARNING | analysis       | Ano 2024 não atingiu o limite: 97 de 100 filmes analisados
+17:57:35 | WARNING | analysis       | Ano 2025 não atingiu o limite: 95 de 100 filmes analisados
+17:57:35 | INFO    | pipeline       | Etapa analise concluída em 0.1 s
+17:57:35 | INFO    | pipeline       | === Etapa: graficos ===
+17:57:37 | INFO    | visualizations | Gráfico salvo: 1_ranking_anual_paises.png
+17:57:37 | INFO    | visualizations | Gráfico salvo: 2_evolucao_paises.png
+17:57:37 | INFO    | visualizations | Gráfico salvo: 3_total_por_pais.png
+17:57:38 | INFO    | visualizations | Gráfico salvo: 4_distribuicao_notas.png
+17:57:38 | INFO    | visualizations | Gráfico salvo: 5_cobertura_coleta.png
+17:57:38 | INFO    | pipeline       | Etapa graficos concluída em 2.8 s
+17:57:38 | INFO    | pipeline       | Pipeline finalizado em 69.4 s

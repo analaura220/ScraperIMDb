@@ -1,0 +1,64 @@
+{
+  "registros_brutos": 1000,
+  "duplicados_removidos": 0,
+  "valores_ausentes": {
+    "titulo": 0,
+    "ano": 0,
+    "nota": 0,
+    "votos": 0,
+    "duracao_min": 0,
+    "generos": 0,
+    "diretores": 0,
+    "paises": 12
+  },
+  "removidos_ano_fora_do_periodo": 0,
+  "removidos_nota_abaixo_do_minimo_ou_ausente": 0,
+  "removidos_sem_titulo": 0,
+  "removidos_sem_pais": 12,
+  "removidos_sem_pais_por_ano": {
+    "2020": 2,
+    "2023": 2,
+    "2024": 3,
+    "2025": 5
+  },
+  "removidos_sem_pais_ids": [
+    "tt10123970",
+    "tt12415546",
+    "tt15176374",
+    "tt15944428",
+    "tt28362963",
+    "tt28459771",
+    "tt32495687",
+    "tt32765621",
+    "tt32965688",
+    "tt33428606",
+    "tt34388152",
+    "tt38063392"
+  ],
+  "removidos_acima_do_limite_anual": 0,
+  "registros_tratados": 988,
+  "filmes_por_ano": {
+    "2016": 100,
+    "2017": 100,
+    "2018": 100,
+    "2019": 100,
+    "2020": 98,
+    "2021": 100,
+    "2022": 100,
+    "2023": 98,
+    "2024": 97,
+    "2025": 95
+  },
+  "parametros": {
+    "anos": [
+      2016,
+      2025
+    ],
+    "nota_minima": 7.0,
+    "votos_minimos": 1000,
+    "limite_por_ano": 100,
+    "tipos_de_titulo": [
+      "movie"
+    ]
+  }
+}

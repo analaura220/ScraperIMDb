@@ -1,0 +1,51 @@
+ano,posicao,pais,qtd_filmes,nota_media,empate_no_corte
+2016,1,United States,61,7.44,False
+2016,2,United Kingdom,16,7.33,False
+2016,3,India,13,7.66,False
+2016,4,France,12,7.42,False
+2016,5,Germany,6,7.12,False
+2017,1,United States,62,7.43,False
+2017,2,United Kingdom,17,7.46,False
+2017,3,India,14,7.62,False
+2017,4,France,11,7.48,False
+2017,5,Germany,5,7.24,False
+2018,1,United States,52,7.41,False
+2018,2,India,23,7.83,False
+2018,3,United Kingdom,10,7.45,False
+2018,4,France,6,7.53,False
+2018,5,Japan,5,7.64,False
+2019,1,United States,57,7.45,False
+2019,2,India,17,7.99,False
+2019,3,United Kingdom,14,7.55,False
+2019,4,France,10,7.59,False
+2019,5,Spain,3,7.57,True
+2020,1,United States,43,7.44,False
+2020,2,India,18,7.63,False
+2020,3,United Kingdom,13,7.56,False
+2020,4,Japan,7,7.94,False
+2020,5,Sweden,4,7.72,True
+2021,1,United States,52,7.39,False
+2021,2,India,21,7.82,False
+2021,3,United Kingdom,12,7.29,False
+2021,4,France,8,7.5,False
+2021,5,Japan,6,7.68,False
+2022,1,United States,48,7.38,False
+2022,2,India,31,7.76,False
+2022,3,United Kingdom,13,7.28,False
+2022,4,France,8,7.44,False
+2022,5,Germany,6,7.45,False
+2023,1,United States,47,7.41,False
+2023,2,India,23,7.65,False
+2023,3,United Kingdom,15,7.39,False
+2023,4,France,8,7.46,False
+2023,5,Japan,7,7.49,False
+2024,1,United States,41,7.33,False
+2024,2,India,31,7.62,False
+2024,3,United Kingdom,13,7.25,False
+2024,4,France,8,7.45,False
+2024,5,Japan,4,7.95,True
+2025,1,United States,38,7.38,False
+2025,2,India,26,7.61,False
+2025,3,United Kingdom,13,7.51,False
+2025,4,France,11,7.35,False
+2025,5,Germany,7,7.39,False

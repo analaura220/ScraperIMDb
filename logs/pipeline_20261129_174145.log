@@ -1,0 +1,36 @@
+17:41:45 | INFO    | pipeline       | Log da execução: /home/ana22/Documents/Faculdade/8periodo/Mineracao de Dados/TrabalhoFinal/logs/pipeline_20261129_174145.log
+17:41:45 | INFO    | pipeline       | Parâmetros: {'start_year': 2016, 'end_year': 2025, 'max_films_per_year': 100, 'min_rating': 8.0, 'min_votes': 1000, 'title_types': ('movie',), 'top_n_countries': 5, 'min_language_precision': 0.8, 'min_language_support': 3, 'min_seconds_between_requests': 1.0, 'max_retries': 4, 'timeout_seconds': 120, 'sparql_batch_size': 50, 'refresh_downloads': False}
+17:41:45 | INFO    | pipeline       | === Etapa: limpeza ===
+17:41:45 | INFO    | data_cleaning  | Limpeza concluída: 573 brutos -> 573 tratados
+17:41:45 | INFO    | database       | Dados tratados salvos em /home/ana22/Documents/Faculdade/8periodo/Mineracao de Dados/TrabalhoFinal/data/processed (573 filmes, 547 vínculos filme-país)
+17:41:45 | INFO    | pipeline       | Etapa limpeza concluída em 0.2 s
+17:41:45 | INFO    | pipeline       | === Etapa: analise ===
+17:41:45 | INFO    | analysis       | Top 5 de 2016: India (22); United States (10); United Kingdom (5); Bangladesh (2); Nepal (2)
+17:41:45 | INFO    | analysis       | Top 5 de 2017: India (14); United States (12); United Kingdom (3); Turkey (2); Russia (1)
+17:41:45 | INFO    | analysis       | Top 5 de 2018: India (24); United States (14); United Kingdom (3); South Korea (2); Japan (2)
+17:41:45 | INFO    | analysis       | Top 5 de 2019: India (25); United States (11); United Kingdom (4); South Korea (2); Turkey (2)
+17:41:45 | INFO    | analysis       | Top 5 de 2020: United States (11); India (10); United Kingdom (6); Japan (5); France (3)
+17:41:45 | INFO    | analysis       | Top 5 de 2021: India (23); United States (10); Japan (5); United Kingdom (3); Canada (3)
+17:41:45 | INFO    | analysis       | Top 5 de 2022: India (31); United States (6); Japan (3); Australia (1); Israel (1)
+17:41:45 | INFO    | analysis       | Top 5 de 2023: India (21); United States (7); South Korea (4); United Kingdom (2); Indonesia (2)
+17:41:45 | INFO    | analysis       | Top 5 de 2024: India (36); United States (10); Japan (2); Jordan (2); Norway (2)
+17:41:45 | INFO    | analysis       | Top 5 de 2025: India (33); United States (8); United Kingdom (4); Ukraine (2); Japan (2)
+17:41:45 | WARNING | analysis       | Ano 2016 não atingiu o limite: 50 de 100 filmes disponíveis com os critérios
+17:41:45 | WARNING | analysis       | Ano 2017 não atingiu o limite: 36 de 100 filmes disponíveis com os critérios
+17:41:45 | WARNING | analysis       | Ano 2018 não atingiu o limite: 58 de 100 filmes disponíveis com os critérios
+17:41:45 | WARNING | analysis       | Ano 2019 não atingiu o limite: 57 de 100 filmes disponíveis com os critérios
+17:41:45 | WARNING | analysis       | Ano 2020 não atingiu o limite: 43 de 100 filmes disponíveis com os critérios
+17:41:45 | WARNING | analysis       | Ano 2021 não atingiu o limite: 53 de 100 filmes disponíveis com os critérios
+17:41:45 | WARNING | analysis       | Ano 2022 não atingiu o limite: 62 de 100 filmes disponíveis com os critérios
+17:41:45 | WARNING | analysis       | Ano 2023 não atingiu o limite: 50 de 100 filmes disponíveis com os critérios
+17:41:45 | WARNING | analysis       | Ano 2024 não atingiu o limite: 85 de 100 filmes disponíveis com os critérios
+17:41:45 | WARNING | analysis       | Ano 2025 não atingiu o limite: 79 de 100 filmes disponíveis com os critérios
+17:41:45 | INFO    | pipeline       | Etapa analise concluída em 0.1 s
+17:41:45 | INFO    | pipeline       | === Etapa: graficos ===
+17:41:47 | INFO    | visualizations | Gráfico salvo: 1_ranking_anual_paises.png
+17:41:48 | INFO    | visualizations | Gráfico salvo: 2_evolucao_paises.png
+17:41:48 | INFO    | visualizations | Gráfico salvo: 3_total_por_pais.png
+17:41:49 | INFO    | visualizations | Gráfico salvo: 4_distribuicao_notas.png
+17:41:49 | INFO    | visualizations | Gráfico salvo: 5_cobertura_coleta.png
+17:41:49 | INFO    | pipeline       | Etapa graficos concluída em 3.4 s
+17:41:49 | INFO    | pipeline       | Pipeline finalizado em 3.7 s
