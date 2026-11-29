@@ -296,14 +296,6 @@ acesso automatizado, e as fontes adotadas não precisam de JavaScript.
 - **Ferramenta:** Claude Code (modelo Claude Opus 5.5, Anthropic), agente de programação executado no terminal/VS Code.
 - **Prompt principal:** o enunciado completo do trabalho (seções 1–13: persona, contexto, requisitos de coleta,
   tratamento, análise, visualizações, arquitetura, testes, entregáveis e metodologia), colado integralmente.
-- **Interações durante o desenvolvimento (orientações da autora):**
-  1. Diante dos filmes sem país, a autora pediu primeiro que o país fosse inferido pelo idioma, com sinalização.
-  2. Depois da análise de precisão dessa inferência, a autora decidiu: *"não analise pelo idioma mais, os filmes
-     sem país você elimina e informa quantos foram eliminados"*. Essa é a regra implementada.
-  3. Ajuda para corrigir o `git push` recusado pelo GitHub (arquivos acima de 100 MB): criação do `.gitignore`
-     e refação do commit local sem os arquivos do IMDb.
-  4. Mudança do critério de nota mínima de 8.0 para **7.0** (*"a nota agora é 7"*), com nova execução do
-     pipeline e atualização dos resultados.
 - **Etapas em que a IA atuou:**
   - Viabilidade: verificação do `robots.txt`, do bloqueio anti-bot e das fontes alternativas (seção 2).
   - Planejamento da arquitetura e implementação de todos os módulos Python.
